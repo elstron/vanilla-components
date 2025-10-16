@@ -1,0 +1,1 @@
+[] Deberia generar un web component a partir de los componentes importados
